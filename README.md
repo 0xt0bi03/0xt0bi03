@@ -17,4 +17,4 @@ C++  Python  Go
 
 - My primary gear: ASUS TUF A15
 
-- Hobbies: Chess, Books, Gym, Watching Podcasts.
+- Other activities: Chess, Books, Gym.
